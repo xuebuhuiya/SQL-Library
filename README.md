@@ -62,6 +62,28 @@ Chain 会额外保存步骤列表、步骤依赖、是否需要事务、是否�
 11. 支持 AI Provider 配置，预留 API / Local 双模式
 12. 支持 JSON 校验和错误提示
 
+## 本地运行
+
+安装依赖：
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+启动应用：
+
+```powershell
+python -m streamlit run app.py
+```
+
+默认访问地址：
+
+```text
+http://localhost:8501
+```
+
+配置文件可以参考 `.env.example`。当前初版默认使用 `AI_PROVIDER=rule`，也就是本地规则分析兜底，不需要 API Key 也能先保存和检索 SQL。
+
 ## 推荐技术方案
 
 第一版建议使用轻量方案：
@@ -85,4 +107,3 @@ Chain 会额外保存步骤列表、步骤依赖、是否需要事务、是否�
 完整需求设计见：
 
 - [SQL_Skill_Library_需求设计文档.md](./SQL_Skill_Library_需求设计文档.md)
-

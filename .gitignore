@@ -12,6 +12,7 @@ venv/
 # Local app data
 data/*.db
 data/*.sqlite
+data/*.log
 data/exports/
 
 # OS / editor
@@ -19,4 +20,3 @@ data/exports/
 Thumbs.db
 .idea/
 .vscode/
-
